@@ -1,6 +1,6 @@
-[![news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127)
-[![rank](https://make.fun/badge/szh1113/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127)
-[![reward](https://make.fun/badge/szh1113/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127)
+[![make.fun](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/szh1113/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/szh1113/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127)
 
 # The World in One Day — Friday 27 November 2026
 
